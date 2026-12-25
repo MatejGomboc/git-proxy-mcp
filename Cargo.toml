@@ -54,7 +54,7 @@ dirs = "7.0.0"
 # 0.21 changed `default` features to empty (0.20 enabled "ssh" + "https"),
 # so they must now be requested explicitly. "https" + "ssh" transitively
 # enable the new "cred" feature that gates `Cred::credential_helper`.
-git2 = { version = "0.21.0", features = ["https", "ssh"] }
+git2 = { version = "0.22.0", features = ["https", "ssh"] }
 
 # Compression for tar.gz archives
 flate2 = "1.0"
